@@ -1,0 +1,12 @@
+### Destination photo credits
+
+Wikimedia Commons photos were resized for the web and retain their original licenses.
+
+| Destination | Photograph and creator | License |
+| --- | --- | --- |
+| Palawan | [Lagoon in El Nido](https://commons.wikimedia.org/wiki/File:Lagoon_in_El_Nido.jpg), Firth m | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Boracay | [Boracay White beach](https://commons.wikimedia.org/wiki/File:Boracay_White_beach.jpg), Oscar W. Rasson | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| Bohol | [The Chocolate Hills of Bohol](https://commons.wikimedia.org/wiki/File:The_Chocolate_Hills_of_Bohol.jpg), Mmlibranda | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Cebu | [Kawasan Falls Cebu](https://commons.wikimedia.org/wiki/File:Kawasan_Falls_Cebu.jpg), Rollymagpayo | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Manila | [Street in Intramuros](https://commons.wikimedia.org/wiki/File:Street_in_Intramuros_(17267094066).jpg), Jorge Láscar | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| Siargao | [Green coconut trees under blue sky](https://unsplash.com/photos/green-coconut-trees-under-blue-sky-clllGLYtLRA), Alejandro Luengo | [Unsplash License](https://unsplash.com/license) |
